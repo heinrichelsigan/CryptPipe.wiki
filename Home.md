@@ -1,29 +1,71 @@
 <header id="title-block-header">
-<h1 class="title">CryptPipe or making symmetric block cipher meta
-permutating again</h1>
+<h1 class="title">CryptPipe or making symmetric cipher permutating
+again</h1>
 <p class="author">Heinrich Elsigan</p>
 <div class="abstract">
-<div class="abstract-title">Abstract</div>
-<p>Hi, I’m <a href="https://heinrichelsigan.area23.at/">Heinrich
-Elsigan</a> I am interested in C#, Java, MSSQL, .Net Core, Android and
-politics, society and the future; currently working as freelancer (one
-person company) and planning a secure endpoint 2 endpoint chat and
-looking to collaborate on reviews for other repositories and projects.
-Article written in LaTeX.</p>
-<ol>
-<li><p>personal tech and political blog <a href="https://area23-at.blogspot.com/">blog.area23.at</a></p></li>
-<li><p>GitHub repositories <a href="https://github.com/heinrichelsigan">github.com/heinrichelsigan/</a></p></li>
-<li><p>StackOverflow <a href="https://stackoverflow.com/users/12213151/heinrich-elsigan?tab=profile">stackoverflow.com/users/12213151/heinrich-elsigan</a></p></li>
-<li><p>Curriculum vitae <a href="https://heinrichelsigan.area23.at/cv">heinrichelsigan.area23.at/cv</a></p></li>
-<li><p>live demo .Net <a href="https://area23.at/net/">area23.at/net</a></p></li>
-</ol>
+    <div class="abstract-title"><a href="https://cqrxs.eu/help/CryptPipe_or_making_symmetric_BlockCipher_meta_permutating_again.pdf" target="_blank">Download .pdf</a></div>
 </div>
 </header>
-<h1 id="thanks-to">Thanks to</h1>
+<h1 id="staged-symmetric-cipher-pipeline">8-staged symmetric cipher
+pipeline</h1>
+<p>An eight staged symmetric block cipher crypto pipeline to improve
+advanced encryption standard based on meta DES, 3DES with P-Box
+S-Box.</p>
+<p>The following image shows you an example of a symmetric cipher 8
+staged encryption pipe and the corresponding decryption inverse
+pipe.</p>
 <figure id="fig:CipherPipeline">
-<img src="https://github.com/heinrichelsigan/CryptPipe/blob/main/docu/html/Symmetric_Cipher_Pipeline.png?raw=true" style="width:100.0%">
-<figcaption><span id="fig:CipherPipeline" data-label="fig:CipherPipeline"></span>Cipher Pipeline</figcaption>
+<img src="https://cqrxs.eu/help/C/Symmetric_Cipher_Pipeline.png" style="width:100.0%" />
+<figcaption><span id="fig:CipherPipeline"
+data-label="fig:CipherPipeline"></span>Cipher Pipeline</figcaption>
 </figure>
+<p>Before entering the encryption pipe, the file can be zipped to avoid
+huge amount of symmetric cipher blocks and after exiting the encryption
+pipe the file can be ascii encoded with base64 mime, uuencode, xxencode
+or hex16, because symmetric chiphered binary files might lose their
+block padding.</p>
+<p>The implementation is based on my blog article: <a
+href="https://area23-at.blogspot.com/2024/04/making-symetric-chiffer-encryption.html">Making
+symmetric cipher encryption meta permutating again</a>, including the
+following symmetric cipher algorithms:</p>
+<ul>
+<li><p><a
+href="https://en.wikipedia.org/wiki/Advanced_Encryption_Standard">Aes</a>,
+AesLight, AesNet, <a
+href="hhttps://en.wikipedia.org/wiki/Advanced_Encryption_Standard">Rijndael</a></p></li>
+<li><p><a href="https://www.schneier.com/">Bruce Schneier</a>’s
+BlowFish, 2-Fish, 3-Fish, 3-Fish-256</p></li>
+<li><p><a
+href="https://en.wikipedia.org/wiki/Camellia_(cipher)">Camellia</a>,
+CamelliaLight</p></li>
+<li><p><a href="https://en.wikipedia.org/wiki/CAST-128">Cast5</a>,
+Cast6</p></li>
+<li><p><a href="https://nsa.gov/">National security agency</a>’s Des,
+3-Des, Triple-Des.Net, <a
+href="https://en.wikipedia.org/wiki/Skipjack_(cipher)">SkipJack</a></p></li>
+<li><p><a
+href="https://en.wikipedia.org/wiki/Kupyna">Dstu7624</a></p></li>
+<li><p><a
+href="https://en.wikipedia.org/wiki/GOST_(block_cipher)">Gost28147</a>,
+<a
+href="https://en.wikipedia.org/wiki/International_Data_Encryption_Algorithm">Idea</a>,
+<a href="https://en.wikipedia.org/wiki/NOEKEON">Noekeon</a></p></li>
+<li><p><a
+href="https://de.wikipedia.org/wiki/RC2_(Blockchiffre)">RC2</a>, <a
+href="https://en.wikipedia.org/wiki/RC5">RC5</a>32, RC564, <a
+href="https://en.wikipedia.org/wiki/RC6">RC6</a></p></li>
+<li><p><a href="https://en.wikipedia.org/wiki/SEED">Seed</a>, <a
+href="https://en.wikipedia.org/wiki/SM4_(cipher)">SM4</a></p></li>
+<li><p><a
+href="https://en.wikipedia.org/wiki/Serpent_(cipher)">Serpent</a>,
+Tnepres</p></li>
+<li><p><a
+href="https://de.wikipedia.org/wiki/Tiny_Encryption_Algorithm">Tea</a>,
+<a href="https://en.wikipedia.org/wiki/XTEA">XTea</a></p></li>
+<li><p>and my own simplest below average symmetric block cipher
+alogrithms: ZenMatrix, ZenMatrix2</p></li>
+</ul>
+<h1 id="thanks-to">Thanks to</h1>
 <p>Normally, thanks to are always at the end of each paper, but the
 people or organizations I benefited from while trying to make AES strong
 again are more important than a simple proof of concept showing that it
@@ -31,16 +73,20 @@ works, except on my raw experimental test form.</p>
 <ol>
 <li><p>Microsoft C# .Net repositories</p>
 <ul>
-<li><p><a href="https://dot.net">dot.net</a>, git:<a href="https://github.com/dotnet/">dotnet</a></p></li>
-<li><p><a href="https://opensource.microsoft.com/">opensource.microsoft.com</a>,
+<li><p><a href="https://dot.net">dot.net</a>, git:<a
+href="https://github.com/dotnet/">dotnet</a></p></li>
+<li><p><a
+href="https://opensource.microsoft.com/">opensource.microsoft.com</a>,
 git:<a href="https://github.com/microsoft">microsoft</a></p></li>
 </ul></li>
 <li><p>Modern crypto libraries and blogs</p>
 <ul>
 <li><p><a href="https://www.bouncycastle.org/">Legion of the Bouncy
 Castle</a>, git:<a href="https://github.com/bcgit">bcgit</a></p></li>
-<li><p><a href="https://www.libtom.net/">libtom.net</a>, git:<a href="https://github.com/libtom/libtomcrypt">libtom/libtomcrypt</a></p></li>
-<li><p><a href="https://cryptopp.com/">cryptopp.com</a> git:<a href="https://github.com/weidai11/cryptopp">weidai11/cryptopp</a></p></li>
+<li><p><a href="https://www.libtom.net/">libtom.net</a>, git:<a
+href="https://github.com/libtom/libtomcrypt">libtom/libtomcrypt</a></p></li>
+<li><p><a href="https://cryptopp.com/">cryptopp.com</a> git:<a
+href="https://github.com/weidai11/cryptopp">weidai11/cryptopp</a></p></li>
 <li><p><a href="https://schneier.com/">Bruce Schneier’s blog
 (blowfish,twofish,threefish)</a></p></li>
 <li><p><a href="https://git.lysator.liu.se/nettle/nettle">GNU
@@ -48,16 +94,23 @@ Nettle</a></p></li>
 </ul></li>
 </ol>
 <h1 id="software">Software</h1>
-<p>Source code of PermAgainCrypt is hosted at Github. <a href="https://github.com/heinrichelsigan/CryptPipe/">G</a>ithub releases
+<p>Source code of PermAgainCrypt is hosted at Github. <a
+href="https://github.com/heinrichelsigan/CryptPipe/">G</a>ithub releases
 contains compiled and linked .exe files for windows, but most users
-prefer download from a separate download site <a href="https://cqrxs.eu/" class="uri">https://cqrxs.eu/</a>.</p>
+prefer download from a separate download site <a
+href="https://cqrxs.eu/" class="uri">https://cqrxs.eu/</a>.</p>
 <h2 id="git-cyptpipe-minimalistic-repository">Git: CyptPipe minimalistic
 repository</h2>
-<p><a href="https://github.com/heinrichelsigan/CryptPipe/" class="uri">https://github.com/heinrichelsigan/CryptPipe/</a></p>
+<p><a href="https://github.com/heinrichelsigan/CryptPipe/"
+class="uri">https://github.com/heinrichelsigan/CryptPipe/</a></p>
 <h2 id="download">Download</h2>
 <p>Go to <a href="https://cqrxs.eu/" class="uri">https://cqrxs.eu/</a>
 or <a href="https://io.cqrxs.eu/" class="uri">https://io.cqrxs.eu/</a>
-and choose latest version. You can directly go to the download area <a href="https://cqrxs.eu/download/" class="uri">https://cqrxs.eu/download/</a> or <a href="https://io.cqrxs.eu/download/" class="uri">https://io.cqrxs.eu/download/</a>. Attention, version before
+and choose latest version. You can directly go to the download area <a
+href="https://cqrxs.eu/download/"
+class="uri">https://cqrxs.eu/download/</a> or <a
+href="https://io.cqrxs.eu/download/"
+class="uri">https://io.cqrxs.eu/download/</a>. Attention, version before
 March 2025 have a 3-fish over Aes-Engine encryption bug, because 3-fish
 uses AES default block size and key length and Bouncy Castle Aes-Engine
 parameters. It works, but settings AES default engine for 3-fish, isn’t
@@ -66,12 +119,15 @@ so serious and please download version after March 30.</p>
 <h2 id="documentation-online-en-decrypt-form">Documentation online
 en-/decrypt form</h2>
 <ul>
-<li><p><a href="https://cqrxs.eu/net/Crypt/">cqrxs.eu/net/Crypt</a></p></li>
-<li><p><a href="https://area23.at/net/Crypt/">area23.at/net/Crypt</a></p></li>
+<li><p><a
+href="https://cqrxs.eu/net/Crypt/">cqrxs.eu/net/Crypt</a></p></li>
+<li><p><a
+href="https://area23.at/net/Crypt/">area23.at/net/Crypt</a></p></li>
 </ul>
 <figure id="fig:SymmetricCipherWebForm">
-<img src="https://github.com/heinrichelsigan/CryptPipe/blob/main/docu/html/Symmetric_Cipher_WebForm.jpg?raw=true" style="width:100.0%">
-<figcaption><span id="fig:SymmetricCipherWebForm" data-label="fig:SymmetricCipherWebForm"></span>Symmetric Cipher
+<img src="https://cqrxs.eu/help/Symmetric_Cipher_WebForm.jpg" style="width:80.0%" />
+<figcaption><span id="fig:SymmetricCipherWebForm"
+data-label="fig:SymmetricCipherWebForm"></span>Symmetric Cipher
 WebForm</figcaption>
 </figure>
 <ol>
@@ -138,15 +194,17 @@ TextArea Source and display decrypted text in TextArea
 Destination.</p></li>
 </ol>
 <h2 id="documentation-of-winform">Documentation of WinForm</h2>
-<p>You can also go directly to <a href="https://github.com/heinrichelsigan/PermAgainCrypt/releases">github.com/heinrichelsigan/PermAgainCrypt/releases</a>
+<p>You can also go directly to <a
+href="https://github.com/heinrichelsigan/CryptPipe/releases">github.com/heinrichelsigan/CryptPipe/releases</a>
 to download newest Gui Form x86 and x64. …</p>
 <figure id="fig:WinForm_CSharp">
-<img src="https://github.com/heinrichelsigan/CryptPipe/blob/main/docu/html/2026-04-23_WinForm_CSharp.png?raw=true" style="width:60.0%">
+<img src="https://cqrxs.eu/help/2026-04-23_WinForm_CSharp.png" style="width:80.0%" />
 <figcaption>WinForm C#</figcaption>
 </figure>
 <figure id="fig:WinForm_Csharp">
-<img src="https://github.com/heinrichelsigan/CryptPipe/blob/main/docu/html/2026-01-25_WinForm_CSharp.png?raw=true" style="width:100.0%">
-<figcaption><span id="fig:WinForm_Csharp" data-label="fig:WinForm_Csharp"></span>WinForm C#</figcaption>
+<img src="https://cqrxs.eu/help/2026-01-25_WinForm_CSharp.png" style="width:100.0%" />
+<figcaption><span id="fig:WinForm_Csharp"
+data-label="fig:WinForm_Csharp"></span>WinForm C#</figcaption>
 </figure>
 <h2 id="java">Java</h2>
 <h3 id="java-prerequesites-jdk-release-date-2018-installed">Java
@@ -164,8 +222,9 @@ PreRequesites JDK release date &gt; 2018 installed</h3>
 <li><p>Microsoft OpenJDK 25.0.2</p></li>
 </ol>
 <figure id="fig:javax.swing.JFrame.java">
-<img src="https://github.com/heinrichelsigan/CryptPipe/blob/main/docu/html/javax_swing_JFrame_java.jpg?raw=true" style="width:50.0%">
-<figcaption><span id="fig:javax.swing.JFrame.java" data-label="fig:javax.swing.JFrame.java"></span>javax.swing.JFrame.java</figcaption>
+<img src="https://cqrxs.eu/help/javax_swing_JFrame_java.jpg" style="width:50.0%" />
+<figcaption><span id="fig:javax.swing.JFrame.java"
+data-label="fig:javax.swing.JFrame.java"></span>javax.swing.JFrame.java</figcaption>
 </figure>
 <h3 id="java-using-jar-without-recompiling">Java using JAR without
 recompiling</h3>
@@ -174,7 +233,7 @@ Change into java directory of repository and then run in ternminal /
 shell:</p>
 <div class="small">
 <pre><code>java -jar eu.cqrxs.gui.jar --main-class eu.cqrxs.gui.CqrJdFrame
-echo "or shorter´java -jar eu.cqrxs.gui.jar"
+echo &quot;or shorter´java -jar eu.cqrxs.gui.jar&quot;
 java -jar eu.cqrxs.gui.jar </code></pre>
 </div>
 <h3 id="java-on-windows-compile-build-launch">Java on Windows: Compile,
@@ -191,7 +250,8 @@ SET MYCLASSPATH=%CLASSPATH%;.\;.\%BCJAR%;.\eu\cqrxs\;.\eu\cqrxs\gui\;.\eu\cqrxs\
 <div class="small">
 <pre><code>java.exe -classpath %MYCLASSPATH% eu\cqrxs\gui\CqrJdFrame.java</code></pre>
 </div>
-<h3 id="java-on-linux-similiar-on-any-other-unix-or-unix-based-macos-on-apple">Java
+<h3
+id="java-on-linux-similiar-on-any-other-unix-or-unix-based-macos-on-apple">Java
 on Linux (similiar on any other Unix or unix based MacOs on Apple)</h3>
 <p>Change Makefile dependent on your JDK installation and bouncy-castle
 version, then run make</p>
@@ -203,7 +263,7 @@ installation and bouncy-castle version: remember: classpath seperator
 under unix is : and NOT semicolon ;</p>
 <div class="small">
 <pre><code>BCJAR=bcprov-lts8on-2.73.10.jar
-MYCLASSPATH="$CLASSPATH:./:./$BCJAR:./eu/cqrxs/:./eu/cqrxs/gui/:./eu/cqrxs/fw/net/:./eu/cqrxs/fw/util/:./eu/cqrxs/fw/crypt/:./eu/cqrxs/fw/crypt/encoding/:./eu/cqrxs/fw/crypt/cipher/:./eu/cqrxs/fw/crypt/hash/:"</code></pre>
+MYCLASSPATH=&quot;$CLASSPATH:./:./$BCJAR:./eu/cqrxs/:./eu/cqrxs/gui/:./eu/cqrxs/fw/net/:./eu/cqrxs/fw/util/:./eu/cqrxs/fw/crypt/:./eu/cqrxs/fw/crypt/encoding/:./eu/cqrxs/fw/crypt/cipher/:./eu/cqrxs/fw/crypt/hash/:&quot;</code></pre>
 </div>
 <p>run: sh jmake.sh, which calls finally:</p>
 <div class="small">
@@ -212,8 +272,12 @@ java $(JAVAFLAGS) -cp $(MYCLASSPATH) eu/cqrxs/gui/CqrJdFrame.java</code></pre>
 </div>
 <h3 id="java-is-jframe-based">Java is JFrame based</h3>
 <ul>
-<li><p><a href="https://docs.oracle.com/javase/8/docs/api/javax/swing/JFrame.html" class="uri">https://docs.oracle.com/javase/8/docs/api/javax/swing/JFrame.html</a></p></li>
-<li><p><a href="https://github.com/openjdk-mirror/jdk7u-jdk/blob/master/src/share/classes/javax/swing/JFrame.java" class="uri">https://github.com/openjdk-mirror/jdk7u-jdk/blob/master/src/share/classes/javax/swing/JFrame.java</a></p></li>
+<li><p><a
+href="https://docs.oracle.com/javase/8/docs/api/javax/swing/JFrame.html"
+class="uri">https://docs.oracle.com/javase/8/docs/api/javax/swing/JFrame.html</a></p></li>
+<li><p><a
+href="https://github.com/openjdk-mirror/jdk7u-jdk/blob/master/src/share/classes/javax/swing/JFrame.java"
+class="uri">https://github.com/openjdk-mirror/jdk7u-jdk/blob/master/src/share/classes/javax/swing/JFrame.java</a></p></li>
 </ul>
 <h2 id="simple-mode---securecipherpipe">Simple mode -
 SecureCipherPipe</h2>
@@ -222,12 +286,17 @@ of the pipe will not be encrypted with the same secure key; furthermore,
 each pipe stage will be encrypted with a secure hashed key with a
 different hash.</p>
 <figure id="fig:Simple_SecureCipherPipe">
-<img src="https://github.com/heinrichelsigan/CryptPipe/blob/main/docu/html/Simple_SecureCipherPipe.png?raw=true" style="width:100.0%">
+<img src="https://cqrxs.eu/help/Simple_SecureCipherPipe.png" style="width:100.0%" />
 <figcaption>Simple SecureCipherPipe</figcaption>
 </figure>
-<p>WebForm for simple mode is <a href="https://area23.at/net/Crypt/AesImprove.aspx" class="uri">https://area23.at/net/Crypt/AesImprove.aspx</a> or <a href="https://cqrxs.eu/net/Crypt/AesImprove.aspx" class="uri">https://cqrxs.eu/net/Crypt/AesImprove.aspx</a></p>
+<p>WebForm for simple mode is <a
+href="https://area23.at/net/Crypt/AesImprove.aspx"
+class="uri">https://area23.at/net/Crypt/AesImprove.aspx</a> or <a
+href="https://cqrxs.eu/net/Crypt/AesImprove.aspx"
+class="uri">https://cqrxs.eu/net/Crypt/AesImprove.aspx</a></p>
 <figure id="fig:WebForm_AesPipeline_Simple">
-<img src="https://github.com/heinrichelsigan/CryptPipe/blob/main/docu/html/2026-04-23_WebForm_AesPipeline_Simple.png?raw=true" style="width:60.0%">
+<img src="https://cqrxs.eu/help/2026-04-23_WebForm_AesPipeline_Simple.png"
+style="width:60.0%" />
 <figcaption>WebForm AesPipeline Simple</figcaption>
 </figure>
 <p>…</p>
@@ -237,14 +306,15 @@ between C# Java in Simple mode</h2>
 Here you see a text encrypted in simple mode in java and decrypted in
 C#.</p>
 <figure id="fig:Java2Csharp_SimpleMode">
-<img src="https://github.com/heinrichelsigan/CryptPipe/blob/main/docu/html/2026-02-25_SimpleModes_CsJava.png?raw=true" style="width:100.0%">
+<img src="https://cqrxs.eu/help/2026-02-25_SimpleModes_CsJava.png" style="width:100.0%" />
 <figcaption>En-/Decryption in simple mode between C# and
 Java</figcaption>
 </figure>
 <p>…</p>
 <h1 id="console-and-cmd-programs">Console and cmd programs</h1>
 <h2 id="windows-console">Windows Console</h2>
-<p>Download the lastest Windows Console from <a href="https://io.cqrxs.eu/download/EU.CqrXs.Console/">io.cqrxs.eu/download/EU.CqrXs.Console/</a></p>
+<p>Download the lastest Windows Console from <a
+href="https://io.cqrxs.eu/download/EU.CqrXs.Console/">io.cqrxs.eu/download/EU.CqrXs.Console/</a></p>
 <h3 id="usage-eu.cqrxs.console.exe">Usage: EU.CqrXs.Console.exe</h3>
 <div class="small">
 <pre><code>Usage:  EU.CqrXs.Console.exe
@@ -273,8 +343,9 @@ Java</figcaption>
     -?  | --gethelp</code></pre>
 </div>
 <figure id="fig:EU.CqrXs.Console.exe">
-<img src="https://github.com/heinrichelsigan/CryptPipe/blob/main/docu/html/20260217_ConsoleText.png?raw=true" style="width:100.0%">
-<figcaption><span id="fig:EU.CqrXs.Console.exe" data-label="fig:EU.CqrXs.Console.exe"></span>Windows
+<img src="https://cqrxs.eu/help/20260217_ConsoleText.png" style="width:100.0%" />
+<figcaption><span id="fig:EU.CqrXs.Console.exe"
+data-label="fig:EU.CqrXs.Console.exe"></span>Windows
 EU.CqrXs.Console.exe</figcaption>
 </figure>
 <h3 id="examples-eu.cqrxs.console.exe">Examples:
@@ -320,47 +391,65 @@ huge amount of symmetric cipher blocks and after exiting the encryption
 pipe the file can be ascii encoded with base64 mime, uuencode, xxencode
 or hex16, because symmetric chiphered binary files might lose their
 block padding.</p>
-<p>Implementation is based on my blog article: <a href="https://area23-at.blogspot.com/2024/04/making-symetric-chiffer-encryption.html">Making
-symmetric cipher encryption meta permutating again</a><span class="citation" data-cites="c1"></span>, including the follwing
-symmetric cipher algorithms:</p>
+<p>Implementation is based on my blog article: <a
+href="https://area23-at.blogspot.com/2024/04/making-symetric-chiffer-encryption.html">Making
+symmetric cipher meta permutating again</a><span class="citation"
+data-cites="c1"></span>, including the follwing symmetric cipher
+algorithms:</p>
 <ul>
-<li><p><a href="https://en.wikipedia.org/wiki/Advanced_Encryption_Standard">Aes</a>,
-AesLight, <a href="https://en.wikipedia.org/wiki/Advanced_Encryption_Standard">Rijndael</a></p></li>
+<li><p><a
+href="https://en.wikipedia.org/wiki/Advanced_Encryption_Standard">Aes</a>,
+AesLight, <a
+href="https://en.wikipedia.org/wiki/Advanced_Encryption_Standard">Rijndael</a></p></li>
 <li><p><a href="https://www.schneier.com/">Bruce Schneier’s</a>
 BlowFish, 2-Fish, 3-Fish</p></li>
-<li><p><a href="https://en.wikipedia.org/wiki/Camellia_(cipher)">Camellia</a>,
+<li><p><a
+href="https://en.wikipedia.org/wiki/Camellia_(cipher)">Camellia</a>,
 CamelliaLight</p></li>
 <li><p><a href="https://en.wikipedia.org/wiki/CAST-128">Cast5</a>,
 Cast6</p></li>
 <li><p><a href="https://nsa.gov/">National security agency’s</a> Des,
-3-Des, <a href="https://en.wikipedia.org/wiki/Skipjack_(cipher)">SkipJack</a></p></li>
-<li><p><a href="https://en.wikipedia.org/wiki/Kupyna">Dstu7624</a></p></li>
-<li><p><a href="https://en.wikipedia.org/wiki/GOST_(block_cipher)">Ghost</a>, <a href="https://en.wikipedia.org/wiki/International_Data_Encryption_Algorithm">Idea</a>,
+3-Des, <a
+href="https://en.wikipedia.org/wiki/Skipjack_(cipher)">SkipJack</a></p></li>
+<li><p><a
+href="https://en.wikipedia.org/wiki/Kupyna">Dstu7624</a></p></li>
+<li><p><a
+href="https://en.wikipedia.org/wiki/GOST_(block_cipher)">Ghost</a>, <a
+href="https://en.wikipedia.org/wiki/International_Data_Encryption_Algorithm">Idea</a>,
 <a href="https://en.wikipedia.org/wiki/NOEKEON">Noekeon</a></p></li>
-<li><p><a href="https://de.wikipedia.org/wiki/RC2_(Blockchiffre)">RC2</a>, <a href="https://en.wikipedia.org/wiki/RC5">RC5</a>32, RC564, <a href="https://en.wikipedia.org/wiki/RC6">RC6</a></p></li>
-<li><p><a href="https://en.wikipedia.org/wiki/SEED">SEED</a>, <a href="https://en.wikipedia.org/wiki/SM4_(cipher)">SM4</a></p></li>
-<li><p><a href="https://en.wikipedia.org/wiki/Serpent_(cipher)">Serpent</a>,
+<li><p><a
+href="https://de.wikipedia.org/wiki/RC2_(Blockchiffre)">RC2</a>, <a
+href="https://en.wikipedia.org/wiki/RC5">RC5</a>32, RC564, <a
+href="https://en.wikipedia.org/wiki/RC6">RC6</a></p></li>
+<li><p><a href="https://en.wikipedia.org/wiki/SEED">SEED</a>, <a
+href="https://en.wikipedia.org/wiki/SM4_(cipher)">SM4</a></p></li>
+<li><p><a
+href="https://en.wikipedia.org/wiki/Serpent_(cipher)">Serpent</a>,
 Tnepres</p></li>
-<li><p><a href="https://de.wikipedia.org/wiki/Tiny_Encryption_Algorithm">Tea</a>,
+<li><p><a
+href="https://de.wikipedia.org/wiki/Tiny_Encryption_Algorithm">Tea</a>,
 <a href="https://en.wikipedia.org/wiki/XTEA">XTea</a></p></li>
 <li><p>and my own simplest symmetric block cipher alogrithms: ZenMatrix,
 ZenMatrix2</p></li>
 </ul>
-<h2 id="what-are-advantages-and-disadvantages-of-symmetric-block-cipher">What
+<h2
+id="what-are-advantages-and-disadvantages-of-symmetric-block-cipher">What
 are advantages and disadvantages of Symmetric Block Cipher</h2>
 <h3 id="advantages">Advantages</h3>
 <p>Since symmetric block cipher ciphers each block in the same
 encrypting way</p>
 <figure id="fig:SymmetricBlockCipherStructure">
-<img src="https://github.com/heinrichelsigan/CryptPipe/blob/main/docu/html/SymmetricBlockCipher_Structure0.png?raw=true" style="width:100.0%">
-<figcaption><span id="fig:SymmetricBlockCipherStructure" data-label="fig:SymmetricBlockCipherStructure"></span>Symmetric
+<img src="https://cqrxs.eu/help/SymmetricBlockCipher_Structure0.png" style="width:100.0%" />
+<figcaption><span id="fig:SymmetricBlockCipherStructure"
+data-label="fig:SymmetricBlockCipherStructure"></span>Symmetric
 BlockCipher Structure</figcaption>
 </figure>
 <p>parallel processing can be implemented quiet easy with average
 performance bust on huge multiprocessor machines.</p>
 <figure id="fig:SymmetricBlockCipherParallelism">
-<img src="https://github.com/heinrichelsigan/CryptPipe/blob/main/docu/html/SymmetricBlockCipher_Structure1.png?raw=true" style="width:100.0%">
-<figcaption><span id="fig:SymmetricBlockCipherParallelism" data-label="fig:SymmetricBlockCipherParallelism"></span>Symmetric
+<img src="https://cqrxs.eu/help/SymmetricBlockCipher_Structure1.png" style="width:100.0%" />
+<figcaption><span id="fig:SymmetricBlockCipherParallelism"
+data-label="fig:SymmetricBlockCipherParallelism"></span>Symmetric
 BlockCipher Parallelism</figcaption>
 </figure>
 <h3 id="disadvantages">Disadvantages</h3>
@@ -371,11 +460,14 @@ binary format signature (MIT magic cookie)</p>
 symmetric cipher block with some heuristic headers and possible
 keys.</p>
 <figure id="fig:SymmetricBlockCipherHeader1stBlock">
-<img src="https://github.com/heinrichelsigan/CryptPipe/blob/main/docu/html/SymmetricBlockCipher_Header_1st_Block.png?raw=true" style="width:100.0%">
-<figcaption><span id="fig:SymmetricBlockCipherHeader1stBlock" data-label="fig:SymmetricBlockCipherHeader1stBlock"></span>Symmetric
+<img src="https://cqrxs.eu/help/SymmetricBlockCipher_Header_1st_Block.png"
+style="width:100.0%" />
+<figcaption><span id="fig:SymmetricBlockCipherHeader1stBlock"
+data-label="fig:SymmetricBlockCipherHeader1stBlock"></span>Symmetric
 BlockCipher Header 1st Block</figcaption>
 </figure>
-<h3 id="most-blockcipher-algorithms-break-on-a-lot-of-0-byte-inside">Most
+<h3
+id="most-blockcipher-algorithms-break-on-a-lot-of-0-byte-inside">Most
 blockcipher algorithms break on a lot of 0 byte inside</h3>
 <p>Most blockcipher algorithms break, when you fill a &gt; 2x BLOCKSIZE
 (byte)0 inside a text or some other file. You can generate such a NULL
@@ -388,71 +480,755 @@ illegal character blocks inside the file to encrypt.</p>
 <h2 id="mathematical-theory">Mathematical theory</h2>
 <div class="large">
 <p>Consider that there are full bijective desterministic inversible
-functions,<br>
+functions,<br />
 where the inverse function of
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>x</mi></msub><mo>=</mo><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo stretchy="false" form="postfix">)</mo></mrow></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>x</mi></msub><mo>=</mo><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">y_x = F(x,...)</annotation></semantics></math>
 is
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>y</mi></msub><mo>=</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo>,</mo><mi>.</mi><mi>.</mi><mo stretchy="false" form="postfix">)</mo></mrow></semantics></math><br>
-then inverse function<br>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>y</mi></msub><mo>=</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo>,</mo><mi>.</mi><mi>.</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">x_y = f(y,..)</annotation></semantics></math><br />
+then inverse function<br />
 to
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>x</mi></msub><mo>=</mo><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mo stretchy="false" form="prefix">(</mo><mi>H</mi><mo stretchy="false" form="prefix">(</mo><mi>I</mi><mo stretchy="false" form="prefix">(</mo><mi>J</mi><mo stretchy="false" form="prefix">(</mo><mi>K</mi><mo stretchy="false" form="prefix">(</mo><mi>L</mi><mo stretchy="false" form="prefix">(</mo><mi>M</mi><mo stretchy="false" form="prefix">(</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow></semantics></math><br>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>y</mi><mi>x</mi></msub><mo>=</mo><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>G</mi><mo stretchy="false" form="prefix">(</mo><mi>H</mi><mo stretchy="false" form="prefix">(</mo><mi>I</mi><mo stretchy="false" form="prefix">(</mo><mi>J</mi><mo stretchy="false" form="prefix">(</mo><mi>K</mi><mo stretchy="false" form="prefix">(</mo><mi>L</mi><mo stretchy="false" form="prefix">(</mo><mi>M</mi><mo stretchy="false" form="prefix">(</mo><mi>N</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo>,</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">y_x = F( G( H( I( J( K( L( M( N(x, ...)))))))))</annotation></semantics></math><br />
 is
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>y</mi></msub><mo>=</mo><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>m</mi><mo stretchy="false" form="prefix">(</mo><mi>l</mi><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mo stretchy="false" form="prefix">(</mo><mi>j</mi><mo stretchy="false" form="prefix">(</mo><mi>i</mi><mo stretchy="false" form="prefix">(</mo><mi>h</mi><mo stretchy="false" form="prefix">(</mo><mi>g</mi><mo stretchy="false" form="prefix">(</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo>,</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow></semantics></math>
-.<br>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mi>y</mi></msub><mo>=</mo><mi>n</mi><mo stretchy="false" form="prefix">(</mo><mi>m</mi><mo stretchy="false" form="prefix">(</mo><mi>l</mi><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mo stretchy="false" form="prefix">(</mo><mi>j</mi><mo stretchy="false" form="prefix">(</mo><mi>i</mi><mo stretchy="false" form="prefix">(</mo><mi>h</mi><mo stretchy="false" form="prefix">(</mo><mi>g</mi><mo stretchy="false" form="prefix">(</mo><mi>f</mi><mo stretchy="false" form="prefix">(</mo><mi>y</mi><mo>,</mo><mi>.</mi><mi>.</mi><mi>.</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">x_y = n( m( l( k( j( i( h( g( f(y,...)))))))))</annotation></semantics></math>
+.<br />
 </p>
 <p>You can see a mappings from ascii-8
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>↦</mo></semantics></math>
-ascii-8,<br>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>↦</mo><annotation encoding="application/x-tex">\longmapsto</annotation></semantics></math>
+ascii-8,<br />
 also always as Matrix from R256
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>↦</mo></semantics></math>
-R256<br>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>↦</mo><annotation encoding="application/x-tex">\longmapsto</annotation></semantics></math>
+R256<br />
 or hexadecimal from Rx100
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>↦</mo></semantics></math>
-Rx100.<br>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>↦</mo><annotation encoding="application/x-tex">\longmapsto</annotation></semantics></math>
+Rx100.<br />
 you can see mappings from UTF-8
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>→</mo></semantics></math>
-<a href="https://en.wikipedia.org/wiki/UTF-8#:~:text=UTF%2D8%20is%20a%20character,than%20any%20alternative%20text%20encoding.">UTF-8</a><br>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mo>→</mo><annotation encoding="application/x-tex">\longrightarrow</annotation></semantics></math>
+<a
+href="https://en.wikipedia.org/wiki/UTF-8#:~:text=UTF%2D8%20is%20a%20character,than%20any%20alternative%20text%20encoding.">UTF-8</a><br />
 </p>
 </div>
-<h2 id="zenmatrix-a-simplest-possible-algortihm-to-basically-understand-symmetric-blockcipher">ZenMatrix
+<h2
+id="zenmatrix-a-simplest-possible-algortihm-to-basically-understand-symmetric-blockcipher">ZenMatrix
 a simplest possible algortihm to basically understand symmetric
 blockcipher</h2>
 <p>Starting from a no permutating 1-matrix, where projection is same as
 base, ZenMatrix generates a permutating mapping with blocksize 16 a
 matrix with only one 1 per row and column (rest is 0) to change position
 inside block and value offset.</p>
-<p><a href="https://area23.at/net/Crypt/ZenMatrixVisualize.aspx" class="uri">https://area23.at/net/Crypt/ZenMatrixVisualize.aspx</a></p>
+<p><a href="https://area23.at/net/Crypt/ZenMatrixVisualize.aspx"
+class="uri">https://area23.at/net/Crypt/ZenMatrixVisualize.aspx</a><br />
+</p>
 <figure id="fig:ZenMatrixVisualize">
-<img src="https://github.com/heinrichelsigan/CryptPipe/blob/main/docu/html/2026-01-25_ZenMatrixVisualize.png?raw=true" style="width:100.0%">
-<figcaption><span id="fig:ZenMatrixVisualize" data-label="fig:ZenMatrixVisualize"></span>ZenMatrix
+<img src="https://cqrxs.eu/help/2026-01-25_ZenMatrixVisualize.png" style="width:70.0%" />
+<figcaption><span id="fig:ZenMatrixVisualize"
+data-label="fig:ZenMatrixVisualize"></span>ZenMatrix
 Visualize</figcaption>
 </figure>
-
-x | x0 | x1 | x2 | x3 | x4 | x5 | x6 | x7 | x8 | x9 | xA | xB | xC | xD | xE | xF |  
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-x0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  
-x1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  
-x2 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  
-x3 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  
-x4 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  
-x5 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  
-x6 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  
-x7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  
-x8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  
-x9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |  
-xA | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |  
-xB | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 |  
-xC | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |  
-xD | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 |  
-xE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |  
-xF | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |  
-
-
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">x</th>
+<th style="text-align: center;">x0</th>
+<th style="text-align: center;">x1</th>
+<th style="text-align: center;">x2</th>
+<th style="text-align: center;">x3</th>
+<th style="text-align: center;">x4</th>
+<th style="text-align: center;">x5</th>
+<th style="text-align: center;">x6</th>
+<th style="text-align: center;">x7</th>
+<th style="text-align: center;">x8</th>
+<th style="text-align: center;">x9</th>
+<th style="text-align: center;">xA</th>
+<th style="text-align: center;">xB</th>
+<th style="text-align: center;">xC</th>
+<th style="text-align: center;">xD</th>
+<th style="text-align: center;">xE</th>
+<th style="text-align: center;">xF</th>
+<th style="text-align: center;"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">x0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">x1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">x2</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">x3</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">x4</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">x5</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">x6</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">x7</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">x8</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">x9</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">xA</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">xB</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">xC</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">xD</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">xE</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"></td>
+</tr>
+<tr>
+<td style="text-align: center;">xF</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<p>When entering he@cqrxs.eu with hash empty and not fully symmetric
+checked, the matrix will look like this:<br />
+</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">x</th>
+<th style="text-align: center;">x0</th>
+<th style="text-align: center;">x1</th>
+<th style="text-align: center;">x2</th>
+<th style="text-align: center;">x3</th>
+<th style="text-align: center;">x4</th>
+<th style="text-align: center;">x5</th>
+<th style="text-align: center;">x6</th>
+<th style="text-align: center;">x7</th>
+<th style="text-align: center;">x8</th>
+<th style="text-align: center;">x9</th>
+<th style="text-align: center;">xA</th>
+<th style="text-align: center;">xB</th>
+<th style="text-align: center;">xC</th>
+<th style="text-align: center;">xD</th>
+<th style="text-align: center;">xE</th>
+<th style="text-align: center;">xF</th>
+<th style="text-align: center;">Mx</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">x0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">8</td>
+</tr>
+<tr>
+<td style="text-align: center;">x1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">5</td>
+</tr>
+<tr>
+<td style="text-align: center;">x2</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: center;">x3</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">b</td>
+</tr>
+<tr>
+<td style="text-align: center;">x4</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;">x5</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;">x6</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">9</td>
+</tr>
+<tr>
+<td style="text-align: center;">x7</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">3</td>
+</tr>
+<tr>
+<td style="text-align: center;">x8</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">e</td>
+</tr>
+<tr>
+<td style="text-align: center;">x9</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">d</td>
+</tr>
+<tr>
+<td style="text-align: center;">xA</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">6</td>
+</tr>
+<tr>
+<td style="text-align: center;">xB</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">7</td>
+</tr>
+<tr>
+<td style="text-align: center;">xC</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">4</td>
+</tr>
+<tr>
+<td style="text-align: center;">xD</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">f</td>
+</tr>
+<tr>
+<td style="text-align: center;">xE</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">a</td>
+</tr>
+<tr>
+<td style="text-align: center;">xF</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">c</td>
+</tr>
+</tbody>
+</table>
+<figure id="fig:ZenMatrix_WinForm">
+<img src="https://cqrxs.eu/help/2026-11-01_ZenMatrix.png" style="width:80.0%" />
+<figcaption><span id="fig:ZenMatrix_WinForm"
+data-label="fig:ZenMatrix_WinForm"></span>ZenMatrix WinForm</figcaption>
+</figure>
 <h1 id="code-examples">Code Examples</h1>
 <h2 id="c-code-example">C# Code Example</h2>
 <div class="small">
-<pre><code>string s = "This is another text to test CipherPipe en-/decryption.";
-string hash = KeyHash.Hex.Hash(key), key = "myKey", 
+<pre><code>string s = &quot;This is another text to test CipherPipe en-/decryption.&quot;;
+string hash = KeyHash.Hex.Hash(key), key = &quot;myKey&quot;, 
         hashIv = KeyHash.Hex.Hash(key);
     
 // 1. C\# constructing a CipherPipe with parameter key and hash
@@ -460,7 +1236,7 @@ CipherPipe cPipe = new CipherPipe(key, hash, EncodingType.Base64,
     ZipType.None, KeyHash.Hex, CipherMode2.CFB);
         
 // 2. constructing with an array of ciphers, e.g. BlowFish;TwoFish;ThreeFish
-string algos = "BlowFish;TwoFish;ThreeFish";
+string algos = &quot;BlowFish;TwoFish;ThreeFish&quot;;
 CipherEnum[] pipeAlgos = CipherEnumExtensions.ParsePipeText(algos);
 cPipe = new CipherPipe(pipeAlgos, 8, EncodingType.Base64,
     ZipType.None, KeyHash.Hex, CipherMode2.CFB);    
@@ -485,32 +1261,31 @@ byte[] outBytes = cPipe.DecodeDecrpytBytes(cbytes, key, hashIv,
 </div>
 <h2 id="java-example">Java Example</h2>
 <div class="small">
-<pre><code>boolean reverseDirection = false; // vars needed l8r 4 cipher pipe
+<pre><code>boolean reverseDirection = false; // vars we need later for cipher pipe
 ZipType zipType = ZipType.None;
 EncodeEnum encodingType = EncodeEnum.None;
 KeyHash keyHash = KeyHash.Hex;
-String inString = "Hallo, byte[] inside String will converted soonly!", 
-    outString = "", passKey = "MySecureKey";
-String optCryptAlgos = "Aes,Des,Des3,Blowfish,Fish2,Fish3";
-String[] algos = optCryptAlgos.split(",;:");   
+String inString = &quot;Hallo, byte[] inside String will converted soonly!&quot;, 
+    outString = &quot;&quot;, passKey = &quot;MySecureKey&quot;;
+String optCryptAlgos = &quot;Aes,Des,Des3,Blowfish,Fish2,Fish3&quot;;
+String[] algos = optCryptAlgos.split(&quot;,;:&quot;);   
 byte[] outBytes = null, inBytes = inString.getBytes(StandardCharsets.UTF_8);
-</code></pre>
-<pre><code>
+    
 CipherPipe pipe;  // Create cipher pipe 4 en-/decrypting
 if (passKey == null || passKey.isEmpty() || algos.length &gt; 0) {
     pipe =  new CipherPipe(algos, Constants.MAX_PIPE_LEN,
         encodingType, zipType, keyHash, CipherMode2.CFB); // ECB default 
-    verbout("Created pipe without passkey: " + pipe.getPipeString());
+    verbout(&quot;Created pipe without passkey: &quot; + pipe.getPipeString());
 } else {
     pipe = new CipherPipe(passKey, keyHash.hash(passKey),
         encodingType, zipType, keyHash, CipherMode2.CFB); // ECB default
-    verbout("Created pipe with passkey=" + passKey + " pipe=" +     
+    verbout(&quot;Created pipe with passkey=&quot; + passKey + &quot; pipe=&quot; +     
         pipe.getPipeString());
 }
 if (!reverseDirection) { // encrypt
     PrintPipe(pipe, reverseDirection);        
     try { // CipherPipe encrypt encode
-        passKey = (passKey.length() == 0) ? " " : passKey;
+        passKey = (passKey.length() == 0) ? &quot; &quot; : passKey;
         outBytes = pipe.encryptEncodeBytes(inBytes, passKey,
                 keyHash.hash(passKey), encodingType, zipType, 
                 keyHash, CipherMode2.CFB);
@@ -522,21 +1297,16 @@ if (!reverseDirection) { // encrypt
     String inString = new String(inBytes);
     PrintPipe(pipe, reverseDirection);        
     try { // CipherPipe decode decrypt
-        passKey = (passKey == null || passKey.isEmpty()) ? "" : passKey;
+        passKey = (passKey == null || passKey.isEmpty()) ? &quot;&quot; : passKey;
         outBytes = pipe.decodeDecrpytBytes(inBytes, passKey,
-            (passKey.isEmpty() ? "" : keyHash.hash(passKey)),
+            (passKey.isEmpty() ? &quot;&quot; : keyHash.hash(passKey)),
             encodingType, zipType, keyHash, CipherMode2.CFB); 
     } catch (Exception exi) {
         exi.printStackTrace();
     }
-}
-</code></pre>
+}</code></pre>
 </div>
 <h2 id="good-luck">Good luck!</h2>
-
-<quotr>CryptPipe or making symmetric block cipher meta permutating again.</quote>
-
 <p>We hope you find PermAgainCrypt useful, and good luck. To contact me,
-use the contacts at <a href="https://heinrichelsigan.area23.at" class="uri">https://heinrichelsigan.area23.at</a>.</p>
-
-Heinrich Elsigan.
+use the contacts at <a href="https://heinrichelsigan.area23.at"
+class="uri">https://heinrichelsigan.area23.at</a>.</p>
