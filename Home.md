@@ -15,7 +15,7 @@ S-Box.</p>
 staged encryption pipe and the corresponding decryption inverse
 pipe.</p>
 <figure id="fig:CipherPipeline">
-<img src="https://cqrxs.eu/help/C/Symmetric_Cipher_Pipeline.png" style="width:100.0%" />
+<img src="https://cqrxs.eu/help/Symmetric_Cipher_Pipeline.png" style="width:100.0%" />
 <figcaption><span id="fig:CipherPipeline"
 data-label="fig:CipherPipeline"></span>Cipher Pipeline</figcaption>
 </figure>
